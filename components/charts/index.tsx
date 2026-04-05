@@ -105,7 +105,7 @@ export function BarChartWidget({
   currency,
   height = 220,
 }: {
-  data: Record<string, number | string>[]
+  data: any[]
   bars: { dataKey: string; color: string; name: string }[]
   xKey?: string
   currency: Currency
