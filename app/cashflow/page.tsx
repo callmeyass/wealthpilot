@@ -2,7 +2,7 @@
 
 import { useCurrency } from '@/contexts/CurrencyContext'
 import { fmtC } from '@/lib/formatters'
-import { cashFlowMonthly, cashFlowProjection } from '@/lib/mock-data'
+import { (cashFlowMonthly as any[]), cashFlowProjection } from '@/lib/mock-data'
 import { Card, KPICard, SectionHeader } from '@/components/ui'
 import { BarChartWidget, AreaChartWidget } from '@/components/charts'
 
