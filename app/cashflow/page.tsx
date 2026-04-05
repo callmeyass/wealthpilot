@@ -48,7 +48,7 @@ export default function CashFlowPage() {
         <Card>
           <SectionHeader title="Entrées vs Sorties" subtitle="6 derniers mois" />
           <BarChartWidget
-            data={cashFlowMonthly}
+            data={cashFlowMonthly as Record<string, string | number>[]}
             bars={[
               { dataKey: 'i', color: '#22C55E', name: 'Entrées' },
               { dataKey: 'o', color: '#F87171', name: 'Sorties' },
